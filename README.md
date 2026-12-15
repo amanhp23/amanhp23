@@ -16,8 +16,8 @@ Building intelligent solutions for real-world challenges through technology, inn
     <img src="https://img.shields.io/badge/Email-amanphaller%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/amanhp23">
-    <img src="https://img.shields.io/badge/GitHub-amanhp23-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <img src="https://img.shields.io/badge/GitHub-amanhp23-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </p>
 ---
 
@@ -257,6 +257,8 @@ I am continuously expanding my technical knowledge through hands-on implementati
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=amanhp23&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
+---
 
 ---
 
