@@ -15,8 +15,8 @@ Building intelligent solutions for real-world challenges through technology, inn
   <a href="mailto:amanphaller@gmail.com">
     <img src="https://img.shields.io/badge/Email-amanphaller%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/amnhp23">
-    <img src="https://img.shields.io/badge/GitHub-amnhp23-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/amanhp23">
+    <img src="https://img.shields.io/badge/GitHub-amanhp23-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 ---
@@ -251,11 +251,11 @@ I am continuously expanding my technical knowledge through hands-on implementati
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=amnhp23&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=amanhp23&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=amnhp23&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=amanhp23&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -264,7 +264,7 @@ I am continuously expanding my technical knowledge through hands-on implementati
 
 - LinkedIn: [Aman HP](https://www.linkedin.com/in/aman-hp)
 - Email: [amanphaller@gmail.com](mailto:amanphaller@gmail.com)
-- GitHub: [amnhp23](https://github.com/amnhp23)
+- GitHub: [amanhp23](https://github.com/amanhp23)
 
 Open to opportunities, collaborations, and conversations in Artificial Intelligence, Machine Learning, Computer Vision, and Software Development.
 
